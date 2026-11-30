@@ -1,0 +1,19 @@
+Desc,att_ang,V,w_y,L_w,D_w,M_wy,M_wx,L_eh,D_eh,M_eh,L_ev,D_ev,M_ev,Ft_eng,Mt_eng,F_H_tdpa,F_V_tdpa,F_L_tdpa,F_H_tdpp_d,F_V_tdpp_d,F_L_tdpp_d,F_H_tdpp_e,F_V_tdpp_e,F_L_tdpp_e
+Pouso nivelado em três rodas CS-VLA 479 (a.2.i + b),0,16.26,0,42.6,3.10,6.9,0,-6.90,0.61,-0.51,0,0,0,3.4292,0.07977,22.90,25.27,0,22.90,124.75,0,22.90,124.75,0
+Pouso nivelado em duas rodas CS-VLA 479 (a.2.ii),0,16.26,0,42.6,3.10,6.9,0,-6.90,0.61,-0.51,0,0,0,3.4292,0.07977,0,0,0,34.46,137.84,0,34.46,137.84,0
+Pouso em tail-down em duas rodas CS-VLA 481 (a.2),18.5,16.26,0,150.28,24.48,17.117,0,2.73,0.32,0.02,0,0,0,3.4292,0.07977,0,0,0,0,78.24,0,0,78.24,0
+Pouso nivelado em uma roda CS-VLA 483,0,16.26,0,42.6,3.10,6.9,0,-6.90,0.61,-0.51,0,0,0,3.4292,0.07977,0,0,0,0,137.39,0,0,0,0
+Forças laterais CS-VLA 485,0,16.26,0,42.6,3.10,6.9,0,-6.90,0.61,-0.51,0,0,0,3.4292,0.07977,0,0,0,0,51.17,51.89,0,51.17,34.25
+Taxiamento (Iscold),0,0,0,0,0,0,0,0,0,0,0,0,0,34.292,0.7977,0.91,11.38,0,3.70,52.59,0,3.70,39.82,0
+Curva (Iscold),0,2.5014,0,1.01,0.07,0.16,0,-0.16,0.01,-0.01,0,0,0,16.7483,0.3896,0,6.15,5.85,23.02,72.88,23.02,0,19.74,0
+Velocidade de mergulho em fator de carga máximo CS-VLA &333(a)(1),1.5260,30.9940,0,223.129,31.12,16.549,0,31.892,5.13,0.165,0,0,0,9.9183,0.198,0,0,0,0,0,0,0,0,0
+Velocidade de cruzeiro em fator de carga mínimo CS-VLA &333(a)(2),-10,22.3156,0,-23.587,8.91,0.683,0,-1.756,0.12,-0.070,0,0,0,30.166,0.718,0,0,0,0,0,0,0,0,0
+Velocidade de mergulho em fator de carga nulo CS-VLA &333(a)(3).,-4.2090,30.9940,0,35.509,4.71,5.522,0,14.601,1.21,-0.152,0,0,0,9.9183,0.198,0,0,0,0,0,0,0,0,0
+Velocidade de manobra em fator de carga nivelado com atuação máxima dos ailerons CS-VLA &455(a)(2)i,5.0350,17.8756,0,92.516,8.36,5.141,10.4543,-0.247,0.023,-0.142,0,0,0,35.118,0.7631,0,0,0,0,0,0,0,0,0
+Velocidade de cruzeiro em fator de carga nivelado com atuação dos ailerons de forma a gerar o mesmo grau de rolamento que na i CS-VLA &455(a)(2)ii,1.5260,22.3156,0,102.923,9.97,7.419,8.4779,1.511,0.14,0.104,0,0,0,30.166,0.718,0,0,0,0,0,0,0,0,0
+Velocidade de manobra com deflexão máxima negativa (n = 1) CS-VLA &423(a),5.1201,17.8756,0,112.8525,10.13,15.8075,0,-25.6326,2.1,-0.1732,0,0,0,35.118,0.7631,0,0,0,0,0,0,0,0,0
+Velocidade de manobra com deflexão máxima positiva (n = 1) CS-VLA &423(a),5.1201,17.8756,0,112.8525,10.13,15.8075,0,16.358,1.43,-0.076,0,0,0,35.118,0.7631,0,0,0,0,0,0,0,0,0
+Velocidade de manobra em fator de carga nivelado com deflexão máxima CS-VLA &441(a)(1),5.1201,17.8756,0,112.8525,10.13,15.8075,0,33.5628,5.7,0.0159,7.693,0.98,-0.026,35.118,0.7631,0,0,0,0,0,0,0,0,0
+Velocidade de manobra em fator de carga nivelado em beta máximo (15°) CS-VLA &441(a)(3),5.1201,17.8756,0,112.8525,10.13,15.8075,0,33.5628,5.7,0.0159,2.201,0.34,-0.019,35.118,0.7631,0,0,0,0,0,0,0,0,0
+Velocidade de manobra em fator de carga nivelado com deflexão máxima contrária a guinada CS-VLA &441(a)(3),5.1201,17.8756,0,112.8525,10.13,15.8075,0,33.5628,5.7,0.0159,-2.940,1.3,0.03,35.118,0.7631,0,0,0,0,0,0,0,0,0
+Tração máxima,0,0,0,0,0,0,0,0,0,0,0,0,0,58.8967,1.29,0,0,0,0,46.32,0,0,46.32,0
